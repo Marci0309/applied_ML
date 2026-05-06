@@ -1,0 +1,32 @@
+# Default training configuration
+seed: 42
+
+data:
+  root: data/raw
+  image_size: 224
+  batch_size: 64
+  num_workers: 4
+  val_size: 0.15
+  test_size: 0.15
+  use_class_weights: true
+
+model:
+  name: transfer            # one of: baseline, cnn_scratch, transfer
+  num_classes: 38
+  pretrained: true
+  freeze_backbone: true     # only used by transfer
+
+training:
+  epochs: 25
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  scheduler: cosine
+  warmup_epochs: 1
+  early_stopping_patience: 5
+  checkpoint_dir: checkpoints
+  log_every: 50
+
+logging:
+  experiment_name: plant_disease
+  out_dir: runs

@@ -1,0 +1,68 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project data — large, regenerable
+data/raw/
+data/processed/
+data/interim/
+data/external/
+
+# Model artefacts
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Logs / runs
+runs/
+logs/
+wandb/
+mlruns/
+*.log
+
+# Environment / secrets
+.env
+.env.*
+kaggle.json
+
+# Coverage / test caches
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit
+.streamlit/secrets.toml
